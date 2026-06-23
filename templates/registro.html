@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!--
+  templates/registro.html
+  =========================
+  Ver la nota de diseno en static/js/view/RegistroView.js: por
+  seguridad, el alta real de usuarios la hace un administrador desde
+  el panel de Gestion de Usuarios, no un formulario publico. Esta
+  pantalla conserva el diseno del mockup y explica el flujo correcto.
+-->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crear Cuenta - Cancer de Cuello Uterino</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+
+<div class="auth-bg">
+  <div class="auth-box">
+    <div class="logo-area">
+      <div class="icono"><span>C</span></div>
+      <div class="nombre-app">Sistema de Diagnostico</div>
+    </div>
+    <h2>Crear Cuenta</h2>
+    <div class="subtitulo">Completa el formulario para registrarte</div>
+
+    <form id="form-registro">
+      <div class="campo">
+        <label>Nombre completo</label>
+        <input type="text" placeholder="Ej: Maria Garcia">
+      </div>
+      <div class="campo">
+        <label>Usuario</label>
+        <input type="text" placeholder="nombre de usuario">
+      </div>
+      <div class="campo">
+        <label>Contrasena</label>
+        <input type="password" placeholder="contrasena">
+      </div>
+      <div class="campo">
+        <label>Confirmar contrasena</label>
+        <input type="password" placeholder="repite la contrasena">
+      </div>
+      <button type="submit" class="btn-principal">Crear Cuenta</button>
+    </form>
+
+    <div class="auth-link">Ya tienes cuenta? <a href="{{ url_for('vistas.login') }}">Iniciar sesion</a></div>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/view/RegistroView.js') }}"></script>
+</body>
+</html>

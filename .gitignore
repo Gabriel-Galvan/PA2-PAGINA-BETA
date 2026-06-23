@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# Base de datos local (se regenera con init_db.py)
+database/cervix_app.db
+
+# Modelos (demasiado grandes para git - usar Git LFS o variable de entorno)
+# Si usas Railway/Render, sube el .keras manualmente o via variable RUTA_MODELO_IA
